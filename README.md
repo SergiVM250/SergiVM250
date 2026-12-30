@@ -1,6 +1,8 @@
-![A pixel-art subway train passing through New York](banner.png)
+[![A pixel-art subway train passing through New York](banner.png)](https://sergivilamasip.com)
 
 # Hi, I'm Sergi
+
+**Ride my website: [sergivilamasip.com](https://sergivilamasip.com)**
 
 First-year Business Administration student at ESADE, in Barcelona. I'm drawn to equity research and financial markets, and I like testing ideas with data: build a bot, let it run, and see whether the idea really holds up.
 
@@ -19,4 +21,4 @@ The code is private for now. The London study will be the first one I publish.
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/sergivilamasip/)
+[Website](https://sergivilamasip.com) · [LinkedIn](https://www.linkedin.com/in/sergivilamasip/)
