@@ -1,16 +1,22 @@
-## Hi there 👋
+![A pixel-art subway train passing through New York](banner.png)
 
-<!--
-**SergiVM250/SergiVM250** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sergi
 
-Here are some ideas to get you started:
+First-year Business Administration student at ESADE, in Barcelona. I'm drawn to equity research and financial markets, and I like testing ideas with data: build a bot, let it run, and see whether the idea really holds up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I set the strategy and the rules, and write the code in Python with AI coding tools.
+
+## What I'm working on
+
+| Project | Status | What it is |
+| --- | --- | --- |
+| **GPU farm** | Active, waiting for prices | A bot that rents graphics cards in the cloud, offers them on a decentralised market and decides when to start, what to charge and when to stop. |
+| **London temperature** | On trial until 31 January 2027 | Can a neighbourhood weather station beat the market that bets on the day's high? Simulated money, with rules fixed in advance and every decision recorded. |
+| **Price gap detector** | On trial | Compares the price of the same coin in several places and simulates the trade with every cost included. |
+| **Polygon speed race** | Closed | Looked profitable at first. Once I measured the order of arrival properly, the realistic result was close to zero. |
+
+The code is private for now. The London study will be the first one I publish.
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/sergivilamasip/)
